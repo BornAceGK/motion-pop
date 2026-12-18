@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Motion Pop | Motion Arcade</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <strong><svg width="44" height="40" viewBox="0 0 44 40" fill="currentColor"><path d="M0 32 12 6q4-6 8 0l4 9-6 13-3-7-5 11zm21 0L33 6q4-6 8 0l3 7-10 19z"/></svg>Motion<span>Pop</span></strong>
+    <button id="help"><i data-lucide="circle-help"></i>How to play</button>
+    <button id="sound" aria-label="Mute sound"><i data-lucide="volume-2"></i></button>
+    <button id="full" aria-label="Toggle fullscreen"><i data-lucide="maximize"></i></button>
+  </header>
+  <main>
+    <nav aria-label="Choose a game"></nav>
+    <section class="card">
+      <div id="poster"></div>
+      <div class="badge"><i data-lucide="clock"></i>60 sec</div>
+      <div class="copy">
+        <h1>Target <span>Rush</span></h1>
+        <p id="instructions">Catch falling targets with either hand before they reach the bottom.</p>
+        <div class="meta"><i data-lucide="trophy"></i> Best score <b id="best">0</b></div>
+        <button class="play" id="camera"><i data-lucide="play"></i>Play with camera</button>
+        <button id="practice">Practice without camera</button>
+      </div>
+    </section>
+    <footer><i data-lucide="shield-check"></i>Your camera stays private. All motion tracking happens on this device.</footer>
+  </main>
+  <div id="arena" hidden>
+    <div id="hud"><b id="score"></b><b id="clock"></b><button id="pause" aria-label="Pause"><i data-lucide="pause"></i></button></div>
+    <output></output>
+    <div id="cue"></div>
+    <canvas id="mirror" aria-label="Live mirrored play area" hidden></canvas>
+    <div id="tip"></div>
+  </div>
+  <dialog>
+    <button id="close" aria-label="Back to arcade"><i data-lucide="x"></i></button>
+    <h2></h2>
+    <div id="info"></div>
+    <video autoplay playsinline muted hidden></video>
+    <p role="status"></p>
+    <div id="actions"></div>
+  </dialog>
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
