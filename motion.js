@@ -34,9 +34,10 @@ let tracker
 export async function loadTracker() {
   if(!tracker){
     const {FilesetResolver,PoseLandmarker}=await import('@mediapipe/tasks-vision')
-    const files=await FilesetResolver.forVisionTasks('/wasm')
+    const base=import.meta.env.BASE_URL
+    const files=await FilesetResolver.forVisionTasks(`${base}wasm`)
     tracker=await PoseLandmarker.createFromOptions(files,{
-      baseOptions:{modelAssetPath:'/pose.task'},runningMode:'VIDEO',numPoses:1
+      baseOptions:{modelAssetPath:`${base}pose.task`},runningMode:'VIDEO',numPoses:1
     })
   }
   return tracker

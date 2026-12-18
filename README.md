@@ -1,5 +1,7 @@
 # MotionPop
 
+[Play MotionPop on GitHub Pages](https://bornacegk.github.io/motion-pop/)
+
 Six 60-second browser games: Cricket Sixes, Target Rush, Halo Hold, Action Shuffle, Pulse Pop and Pin Rally. Play with a webcam or use the camera-free practice controls.
 
 ## Run locally
@@ -15,7 +17,7 @@ Open the localhost URL printed by Vite. Camera access requires localhost or HTTP
 
 For Cricket Sixes, clear the area and use a plastic bat with bright tape near the tip. Select the tape in the camera preview. Use short, gentle swings and no real ball.
 
-Run `npm test` for motion and scoring tests or `npm run build` to generate a production build. Serve the build at the web root so the model and runtime URLs resolve.
+Run `npm test` for motion and scoring tests or `npm run build` to generate a production build. Pushes to `main` automatically test and deploy the arcade to GitHub Pages using `npm run build -- --base=/motion-pop/`.
 
 ## Third-party assets
 
